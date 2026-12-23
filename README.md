@@ -26,6 +26,7 @@ Hi there! 👋 I'm Joseph Alan J, a Network Engineer and Cybersecurity professio
 - Azure Administrator Associate AZ-104
 - PNPT by TCM
 - Cisco Certified Network Associate CCNA 200-301
+- Juniper JNCIA-JUNOS
 
 🚀 **Skills**
 
